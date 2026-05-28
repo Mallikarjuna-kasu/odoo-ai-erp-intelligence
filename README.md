@@ -62,7 +62,7 @@ Odoo 19 CE ──▶ Backend (Intelligence) ──┬──▶ Ops Command Cente
 Live operations table with SLA risk scores, anomaly flags, and priority tiers.
 
 <div align="center">
-  <img src="docs/screenshot-01-odoo-operations-hub.png" width="90%" />
+  <img src="assests/01-odoo-operations-hub.png" width="90%" />
 </div>
 
 ---
@@ -71,7 +71,7 @@ Live operations table with SLA risk scores, anomaly flags, and priority tiers.
 Real-time dashboard: stat cards, workflow distribution chart, live operations stream, and operational action triggers.
 
 <div align="center">
-  <img src="docs/screenshot-02-react-dashboard.png" width="90%" />
+  <img src="assests/02-react-dashboard.png" width="90%" />
 </div>
 
 ---
@@ -80,7 +80,7 @@ Real-time dashboard: stat cards, workflow distribution chart, live operations st
 Swagger UI proving the API is live and returning real JSON from the intelligence layer.
 
 <div align="center">
-  <img src="docs/screenshot-03-fastapi-swagger.png" width="90%" />
+  <img src="assests/03-fastapi-swagger.png" width="90%" />
 </div>
 
 ---
@@ -91,7 +91,7 @@ Backend actively scraped and **UP**. Prometheus self-monitoring **UP**.
 > ⚠️ *Odoo 19 CE does not expose a native `/metrics` endpoint, so the Odoo target shows DOWN. Observability is correctly implemented at the backend intelligence layer.*
 
 <div align="center">
-  <img src="docs/screenshot-04-prometheus-targets.png" width="90%" />
+  <img src="assests/04-prometheus-targets.png" width="90%" />
 </div>
 
 ---
@@ -100,7 +100,7 @@ Backend actively scraped and **UP**. Prometheus self-monitoring **UP**.
 `PalyamIQ EnterpriseOps Metrics` dashboard visualizing `http_requests_total` with endpoint-level breakdown.
 
 <div align="center">
-  <img src="docs/screenshot-05-grafana-metrics.png" width="90%" />
+  <img src="assests/05-grafana-metrics.png" width="90%" />
 </div>
 
 ---
@@ -109,7 +109,7 @@ Backend actively scraped and **UP**. Prometheus self-monitoring **UP**.
 Supplier risk card showing performance metrics, AI Risk Score (87%), and actionable AI recommendation.
 
 <div align="center">
-  <img src="docs/screenshot-06-odoo-remediate.png" width="90%" />
+  <img src="assests/06-procurement-intel.png" width="90%" />
 </div>
 
 ---
@@ -118,7 +118,7 @@ Supplier risk card showing performance metrics, AI Risk Score (87%), and actiona
 Natural language query (*"Why are inventory shortages happening?"*) with structured ERP intelligence response.
 
 <div align="center">
-  <img src="docs/screenshot-07-ai-copilot.png" width="90%" />
+  <img src="assests/07-ai-copilot.png" width="90%" />
 </div>
 
 ---
