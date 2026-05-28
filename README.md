@@ -1,4 +1,4 @@
-# ⚡ PalyamIQ EnterpriseOps
+# ⚡ EnterpriseOps
 
 ### AI-native ERP Intelligence Layer for Odoo 19 CE
 
