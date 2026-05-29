@@ -67,7 +67,7 @@ Live operations table with SLA risk scores, anomaly flags, and priority tiers.
 
 ---
 
-### 02 — React Command Center
+### 02 — Command Center
 Real-time dashboard: stat cards, workflow distribution chart, live operations stream, and operational action triggers.
 
 <div align="center">
